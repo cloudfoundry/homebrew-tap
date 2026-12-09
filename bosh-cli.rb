@@ -1,19 +1,19 @@
 class BoshCli < Formula
   desc "BOSH CLI"
   homepage "https://bosh.io/docs/cli-v2.html"
-  version "7.11.3"
+  version "7.11.4"
 
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://storage.googleapis.com/bosh-cli-artifacts/bosh-cli-#{version}-darwin-arm64"
-      sha256 "095e1b523395485d279f1a1f6eb919bef26e9adc778df35d647d99515be9e1dd"
+      sha256 "1f9dc69b29596679734563068f6ba06c53c480b7e0f20426313714a2eea187fb"
     else
       url "https://storage.googleapis.com/bosh-cli-artifacts/bosh-cli-#{version}-darwin-amd64"
-      sha256 "cc75902e18c1b6a1edac24b952db7293452caf01002e5d2521616dc9b13e7648"
+      sha256 "cfa0aa6db477daf5546fdbf8f61ee6a0317c85da60385d2f763c98749821aa26"
     end
   elsif OS.linux?
     url "https://storage.googleapis.com/bosh-cli-artifacts/bosh-cli-#{version}-linux-amd64"
-    sha256 "e2f56ddb71605ee08712e90910844bcbfc12ea37fab0af0850b124441d2861ab"
+    sha256 "e4cf796a3a8ed9b19110b0ac43e90add0f8f659230d8cfa89fe235f417069465"
   end
 
   option "with-bosh2", "Rename binary to 'bosh2'. Useful if the old Ruby CLI is needed."
