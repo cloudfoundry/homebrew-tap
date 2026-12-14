@@ -1,23 +1,23 @@
 class Bbl < Formula
   desc "Command line utility for standing up a BOSH director on an IAAS of your choice."
   homepage "https://github.com/cloudfoundry/bosh-bootloader"
-  version "v9.0.54"
+  version "v9.0.55"
 
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/cloudfoundry/bosh-bootloader/releases/download/#{version}/bbl-#{version}_osx_arm64"
-      sha256 "0807b6596e6c0993bb668fcab8f1ca6798e1614c0794a92dd7f966bea51a5cc0"
+      sha256 "7db948b0c5e69d8fc27a65df1b3977d107f1dcabf2dc7a2156b17ea6320c4ea7"
     else
       url "https://github.com/cloudfoundry/bosh-bootloader/releases/download/#{version}/bbl-#{version}_osx_amd64"
-      sha256 "8602f7086396f650171aedf3187ac8070b24a67aab57953240c877927e5270da"
+      sha256 "ccd387c8e12a3a412d80b6fa8bcf14b732b6eb105d17544dccefe83c62303068"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/cloudfoundry/bosh-bootloader/releases/download/#{version}/bbl-#{version}_linux_arm64"
-      sha256 "5757f7be9a4700369277381f3bd536f78b671427bcde913a7d3730937b304d50"
+      sha256 "0f61d3b7e68f5fe1017f32341113b74ec51727d34198664604ed9d9027bcd197"
     else
       url "https://github.com/cloudfoundry/bosh-bootloader/releases/download/#{version}/bbl-#{version}_linux_amd64"
-      sha256 "5900a88cc65455c1a2cf2a55148186969efb0fe2e92fd62e0b219f23f996947e"
+      sha256 "5f06bb299f26fea601def5c79adf667be1f6ffd0f156ef61008438d99d30e5a4"
     end
   end
 
