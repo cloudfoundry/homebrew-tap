@@ -4,23 +4,23 @@
 class CredhubCli < Formula
   desc "CredHub CLI"
   homepage "https://github.com/cloudfoundry/credhub-cli"
-  version "2.9.64"
+  version "2.9.65"
 
   if OS.mac?
     if Hardware::CPU.arm64?
-      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.64/credhub-darwin-arm64-2.9.64.tgz"
-      sha256 "8f3f80489a15fd637f57e2a770b73a20751db8b1a8b9073cf1f422df76643f6e"
+      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.65/credhub-darwin-arm64-2.9.65.tgz"
+      sha256 "b994fe025929f6ff75cc1cc218c1f1a295da298d0c08894457ac396764e56d25"
     else
-      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.64/credhub-darwin-amd64-2.9.64.tgz"
-      sha256 "80d466ba942e331dd405d2429f4b1d645a9b33d13b4de20247cf752ecdb8d4da"
+      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.65/credhub-darwin-amd64-2.9.65.tgz"
+      sha256 "e0f9c82891ecd50641f35b8656a57329941e360b41d0d88594efab02c320f507"
     end
   elsif OS.linux?
     if Hardware::CPU.arm64?
-      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.64/credhub-linux-arm64-2.9.64.tgz"
-      sha256 "e0cbe7fca7e3aebe683f83ee681734a97b0ebba48dfd5af2afece4c4e5369d81"
+      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.65/credhub-linux-arm64-2.9.65.tgz"
+      sha256 "f77b8ee0e6367c945b835c26ec1a07918b92ac106a267077d9801c4d45fed046"
     else
-      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.64/credhub-linux-amd64-2.9.64.tgz"
-      sha256 "69fbcf85638934c0c71304e3ac0ea8aa2907b8372e3a96548200f61067f1a071"
+      url "https://github.com/cloudfoundry/credhub-cli/releases/download/2.9.65/credhub-linux-amd64-2.9.65.tgz"
+      sha256 "fc248caa9e6f1dc6e621e90568bd8928480f0ab39550c395593a07f2a87b583c"
     end
   end
 
